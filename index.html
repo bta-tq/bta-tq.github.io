@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmad Bari Taqiyyah — Application Support & Automation Engineer</title>
+  <meta name="description" content="Portofolio Ahmad Bari Taqiyyah: Application Support, IT Operations, dan Otomasi Python/GitHub Actions." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-200 antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="font-semibold text-white tracking-tight text-lg">
+        Bari<span class="text-emerald-400">.dev</span>
+      </a>
+      <nav class="hidden sm:flex items-center gap-6 text-sm text-slate-300">
+        <a href="#proyek" class="hover:text-white transition">Proyek</a>
+        <a href="#keahlian" class="hover:text-white transition">Keahlian</a>
+        <a href="#pengalaman" class="hover:text-white transition">Pengalaman</a>
+        <a href="#kontak" class="hover:text-white transition">Kontak</a>
+      </nav>
+      <a href="#kontak" class="text-xs sm:text-sm font-medium px-3.5 py-2 rounded-lg bg-emerald-500 text-slate-950 hover:bg-emerald-400 transition">
+        Hubungi Saya
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6">
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 sm:pt-40 sm:pb-24 border-b border-slate-800/70">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-medium mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Terbuka untuk peluang Application Support &amp; IT Automation
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-bold text-white tracking-tight leading-tight">
+          Ahmad Bari Taqiyyah
+        </h1>
+        <p class="mt-2 text-xl sm:text-2xl font-medium text-slate-400">
+          Application Support &amp; Automation Engineer
+        </p>
+        <p class="mt-6 text-slate-300 leading-relaxed text-base sm:text-lg">
+          Saya membantu tim menjaga operasional aplikasi tetap stabil sekaligus memangkas pekerjaan repetitif lewat skrip Python, alur kerja otomatis, dan dokumentasi yang rapi.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#proyek" class="px-5 py-2.5 rounded-lg bg-white text-slate-950 font-medium text-sm hover:bg-slate-200 transition">
+            Lihat Studi Kasus
+          </a>
+          <a href="https://github.com/bta-tq" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-lg border border-slate-700 text-slate-200 font-medium text-sm hover:border-slate-500 hover:bg-slate-900 transition">
+            Profil GitHub ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyek Unggulan -->
+    <section id="proyek" class="py-20 border-b border-slate-800/70 scroll-mt-16">
+      <div class="mb-10">
+        <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Proyek Unggulan</h2>
+        <p class="mt-2 text-slate-400">Studi kasus berbasis Masalah, Solusi, dan Dampak nyata.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Kartu 1 -->
+        <article class="rounded-2xl bg-slate-900/60 border border-slate-800 p-6 flex flex-col justify-between hover:border-slate-700 transition">
+          <div>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="text-xs px-2.5 py-1 rounded-md bg-slate-800 text-emerald-300">Python</span>
+              <span class="text-xs px-2.5 py-1 rounded-md bg-slate-800 text-emerald-300">GitHub Actions</span>
+              <span class="text-xs px-2.5 py-1 rounded-md bg-slate-800 text-emerald-300">Cron</span>
+              <span class="text-xs px-2.5 py-1 rounded-md bg-slate-800 text-emerald-300">Telegram Bot</span>
+            </div>
+            <h3 class="text-lg font-semibold text-white">
+              Automated Job-Alert Pipeline
+            </h3>
+            <dl class="mt-4 space-y-3 text-sm leading-relaxed text-slate-300">
+              <div>
+                <dt class="font-medium text-slate-400">Masalah</dt>
+                <dd>Memantau lowongan secara manual di berbagai platform memakan waktu dan berisiko melewatkan posisi yang sesuai.</dd>
+              </div>
+              <div>
+                <dt class="font-medium text-slate-400">Solusi</dt>
+                <dd>Membangun alur kerja gabungan antara <code class="text-emerald-300 text-xs">cek_loker.yml</code> di GitHub Actions untuk Glints dan skrip lokal <code class="text-emerald-300 text-xs">bot_lokal.py</code> terjadwal (cron pukul 08.00 &amp; 13.00) dengan profil browser terisolasi untuk JobStreet dan Kalibrr.</dd>
+              </div>
+              <div>
+                <dt class="font-medium text-slate-400">Dampak</dt>
+                <dd>Pembaruan lowongan relevan terkirim otomatis ke Telegram tanpa pengecekan manual berulang.</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800">
+            <a href="https://github.com/bta-tq/bot-loker-github" target="_blank" rel="noopener noreferrer" class="text-sm font-medium text-emerald-400 hover:text-emerald-300 transition">
+              Lihat Repo bta-tq/bot-loker-github ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Kartu 2 -->
+        <article class="rounded-2xl bg-slate-900/60 border border-slate-800 p-6 flex flex-col justify-between hover:border-slate-700 transition">
+          <div>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="text-xs px-2.5 py-1 rounded-md bg-slate-800 text-emerald-300">Web App</span>
+              <span class="text-xs px-2.5 py-1 rounded-md bg-slate-800 text-emerald-300">Excel / Sheets</span>
+              <span class="text-xs px-2.5 py-1 rounded-md bg-slate-800 text-emerald-300">UAT</span>
+              <span class="text-xs px-2.5 py-1 rounded-md bg-slate-800 text-emerald-300">Operations</span>
+            </div>
+            <h3 class="text-lg font-semibold text-white">
+              Warehouse Management &amp; Inventory Tracking System
+            </h3>
+            <dl class="mt-4 space-y-3 text-sm leading-relaxed text-slate-300">
+              <div>
+                <dt class="font-medium text-slate-400">Masalah</dt>
+                <dd>Pencatatan keluar-masuk stok dan pelaporan inventaris membutuhkan struktur terpusat agar mudah diaudit.</dd>
+              </div>
+              <div>
+                <dt class="font-medium text-slate-400">Solusi</dt>
+                <dd>Merancang sistem manajemen gudang berbasis web serta menstandardisasi basis data inventaris dan alur pelaporan kunjungan lapangan.</dd>
+              </div>
+              <div>
+                <dt class="font-medium text-slate-400">Dampak</dt>
+                <dd>Mempercepat rekonsiliasi stok dan mempermudah tim operasional melacak ketersediaan barang.</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-800">
+            <span class="text-sm text-slate-500">Dokumentasi &amp; studi kasus internal</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Matriks Keahlian -->
+    <section id="keahlian" class="py-20 border-b border-slate-800/70 scroll-mt-16">
+      <div class="mb-10">
+        <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Keahlian Utama</h2>
+        <p class="mt-2 text-slate-400">Teknologi dan perangkat kerja yang biasa saya gunakan sehari-hari.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-6">
+        <div class="rounded-xl bg-slate-900/40 border border-slate-800 p-5">
+          <h3 class="font-semibold text-white mb-3">Automation &amp; Scripting</h3>
+          <div class="flex flex-wrap gap-2 text-xs text-slate-300">
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">Python</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">Virtual Environments</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">Cron Scheduling</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">GitHub Actions</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">Telegram Bot API</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">Browser Automation</span>
+          </div>
+        </div>
+
+        <div class="rounded-xl bg-slate-900/40 border border-slate-800 p-5">
+          <h3 class="font-semibold text-white mb-3">Application &amp; IT Support</h3>
+          <div class="flex flex-wrap gap-2 text-xs text-slate-300">
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">Troubleshooting</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">Incident Tracking</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">TeamViewer</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">TP-Link / Network Setup</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">Attendance Devices</span>
+          </div>
+        </div>
+
+        <div class="rounded-xl bg-slate-900/40 border border-slate-800 p-5">
+          <h3 class="font-semibold text-white mb-3">Dokumentasi &amp; QA</h3>
+          <div class="flex flex-wrap gap-2 text-xs text-slate-300">
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">User Acceptance Testing (UAT)</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">Field-Visit Reporting</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">SOP &amp; Technical Writing</span>
+          </div>
+        </div>
+
+        <div class="rounded-xl bg-slate-900/40 border border-slate-800 p-5">
+          <h3 class="font-semibold text-white mb-3">Data &amp; Lingkungan Kerja</h3>
+          <div class="flex flex-wrap gap-2 text-xs text-slate-300">
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">Microsoft Excel</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">Google Sheets</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">Ubuntu 22.04 LTS</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">macOS</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">Windows</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-800/80">VS Code</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pengalaman & Cara Kerja -->
+    <section id="pengalaman" class="py-20 border-b border-slate-800/70 scroll-mt-16">
+      <div class="grid md:grid-cols-2 gap-12">
+        <div>
+          <h2 class="text-2xl font-bold text-white tracking-tight mb-6">Pengalaman</h2>
+          <div class="space-y-6 border-l border-slate-800 pl-6">
+            <div class="relative">
+              <span class="absolute -left-[29px] top-1.5 w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+              <h3 class="font-semibold text-white">Application Support &amp; IT Operations</h3>
+              <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+                Terbiasa bekerja dalam operasional berbasis shift terstruktur, menangani gangguan teknis harian, dokumentasi sistem, dan transisi vendor dengan komunikasi yang jelas.
+              </p>
+            </div>
+            <div class="relative">
+              <span class="absolute -left-[29px] top-1.5 w-2.5 h-2.5 rounded-full bg-slate-600"></span>
+              <h3 class="font-semibold text-white">Pengembangan Otomasi Mandiri</h3>
+              <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+                Aktif membangun alat bantu produktivitas berbasis CLI, skrip Python, dan pipeline GitHub Actions untuk efisiensi tugas rutin.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="text-2xl font-bold text-white tracking-tight mb-6">Cara Kerja</h2>
+          <ul class="space-y-4 text-sm text-slate-300 leading-relaxed">
+            <li class="flex gap-3">
+              <span class="text-emerald-400 font-semibold">01</span>
+              <div>
+                <strong class="text-white block">Dokumentasi Rapi</strong>
+                Setiap perbaikan dan alur kerja dicatat agar mudah direplikasi tim.
+              </div>
+            </li>
+            <li class="flex gap-3">
+              <span class="text-emerald-400 font-semibold">02</span>
+              <div>
+                <strong class="text-white block">Otomatisasi Praktis</strong>
+                Tugas yang berulang lebih baik dijalankan mesin agar fokus tetap pada masalah prioritas.
+              </div>
+            </li>
+            <li class="flex gap-3">
+              <span class="text-emerald-400 font-semibold">03</span>
+              <div>
+                <strong class="text-white block">Lintas Platform</strong>
+                Nyaman bekerja di ekosistem Linux, macOS, maupun Windows.
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak / Footer -->
+    <footer id="kontak" class="py-20 text-center scroll-mt-16">
+      <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+        Tertarik berdiskusi atau berkolaborasi?
+      </h2>
+      <p class="mt-3 text-slate-400 max-w-lg mx-auto text-sm sm:text-base">
+        Kirim pesan untuk peluang Application Support, IT Operations, atau proyek otomasi.
+      </p>
+      <div class="mt-8 flex flex-wrap justify-center gap-3">
+        <!-- Ganti email & LinkedIn Anda di bawah ini -->
+        <a href="mailto:bari.btatq@gmail.com" class="px-5 py-2.5 rounded-lg bg-emerald-500 text-slate-950 font-medium text-sm hover:bg-emerald-400 transition">
+          Email Saya
+        </a>
+        <a href="https://github.com/bta-tq" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-lg border border-slate-700 text-slate-200 font-medium text-sm hover:border-slate-500 hover:bg-slate-900 transition">
+          GitHub
+        </a>
+        <a href="https://linkedin.com/in/bartaq-tq" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-lg border border-slate-700 text-slate-200 font-medium text-sm hover:border-slate-500 hover:bg-slate-900 transition">
+          LinkedIn
+        </a>
+      </div>
+      <p class="mt-14 text-xs text-slate-500">
+        &copy; 2026 Ahmad Bari Taqiyyah — Di-deploy otomatis via GitHub Actions &amp; GitHub Pages.
+      </p>
+    </footer>
+
+  </main>
+</body>
+</html>
